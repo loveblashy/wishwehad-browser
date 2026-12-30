@@ -1,0 +1,22 @@
+# What's new
+
+- **1.22.0** Settings shows one part at a time, picked on the left. Searching still looks through all of them. The browser can say when there is a new version. Full-page screenshots check that everything was drawn.
+- **1.21.0** Windows: saved passwords can be shown, copied and exported after Windows Hello says it's you, the browser is in the Start menu, everything is saved before a shutdown, and F5, Alt+D and other usual keys work. Mac: ⇧⌘] and ⇧⌘[ also switch tabs, and ⌘+ zooms in.
+- **1.20.0** Open tabs and bookmarks survive a power cut or a damaged file. The toolbar comes back by itself if it crashes. Every update first keeps a backup you can load in Settings. Unexpected errors no longer put a box on your screen. The first start is faster, and computers with 8 GB of memory pause unused tabs sooner. Fixed the wording of the question before leaving a page.
+- **1.19.0** Profiles: separate bookmarks, history, sign-ins, passwords, extensions and tabs for each person. Backups also keep saved groups and sessions, the reading list, and sites you changed, and loading one has Undo. Saved sessions can be renamed.
+- **1.18.0** Many more extensions work: some used to stop as soon as they started. Details shows their errors, and a bad update goes back to the old version. Move a tab to another window, or drag it out. Split screen has a close button, can swap sides, and comes back in one step. The command menu finds bookmarks and recent sites, and opens addresses. Dark mode for only one site, or only when your computer is dark.
+- **1.17.0** Strong passwords: offered when you sign up, and saved by themselves. Export passwords as a locked file for another computer, or a plain file for another browser. The Privacy page shows what protects you and what sites may use. Safer: boxes a page hides from you stay empty, other programs can't start the browser in a way that lets them steer it, and sleep ends the minute in which passwords can be shown.
+- **1.16.0** Right-click on bookmarks, history and downloads. Pick several bookmarks to open, move or delete. Undo for deleted history and for downloads taken off the list. Select a whole day of history, see more from one site, or forget a site. Move a downloaded file to the Trash.
+- **1.15.0** Reader: pick the font, width, and space between lines and paragraphs, and see how much is left to read. It shows the date and main picture when the page has them. Escape leaves. Mini player: the tab it came from is marked, you can go back to it, and closing that tab offers to reopen it.
+- **1.14.0** The goat rises in when a new tab opens (can be turned off). Clear or hide recent sites on the homepage, with Undo. Just start typing on a new tab to search. Search inside Settings. Same grays everywhere, and black or white site icons stay visible. Leaving full screen with the green button no longer leaves the video over the toolbar.
+- **1.13.0** Easier with many tabs: they stay wide enough to read, the row scrolls, and a button finds any of them. The sidebar has everything in it and folds to icons. The menu is in groups and never cut off. Bigger toolbar icons. More on right-click.
+- **1.12.1** The name is on the welcome page.
+- **1.12.0** White mode. A welcome page that asks black or white, and whether to be your default browser. Block This: right-click an ad to hide it for good. Warnings before known scam sites, with an off switch. Secure versions of sites first, and no tracking bits in links.
+- **1.11.0** Much better at stopping ads: tabs and pages you didn't ask for no longer open, also from inside video players. If something you wanted was stopped, press Open it.
+- **1.10.1** The goat is clean black and white again, with the blood, in the new pose.
+- **1.10.0** Privacy page: what is kept, what is sent and to whom. Ready to say when there is a new version (off until there is a place to publish them).
+- **1.9.0** The goat faces the other way. Tabs are paused sooner when many are open. Works better with screen readers and the keyboard (F6).
+- **1.8.0** Command menu (Cmd/Ctrl+Shift+K), saved sessions, search shortcuts like @yt.
+- **1.7.0** New goat. Safety check for weak and reused passwords, and safer handling of passwords.
+- **1.6.0** Shields list what was blocked, and hide more leftover ads.
+- **1.5.0** Sidebar, reading list, small messages.
