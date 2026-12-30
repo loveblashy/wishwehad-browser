@@ -1,0 +1,28 @@
+# One time only: joins the pieces of the downloads, checks them, and publishes the version.
+name: Publish the downloads
+on:
+  push:
+    paths: ['.github/workflows/publish.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          set -euo pipefail
+          mkdir pieces
+          gh release download v1.22.0 --dir pieces --pattern 'mac.*' --pattern 'win.*'
+          test "$(ls pieces | wc -l)" = 30
+          cat pieces/mac.* > wishwehad-browser-mac-arm64.dmg
+          cat pieces/win.* > wishwehad-browser-win-x64.zip
+          echo "36e741ac599a59a3fc6609bd0c5b74a3ba56b31621a626f9d3e001b5a36c220a  wishwehad-browser-mac-arm64.dmg" > sums
+          echo "09413310763e49293fe0fab1520a6093c1c6125d0cc8840e38e679582844082a  wishwehad-browser-win-x64.zip" >> sums
+          sha256sum -c sums
+          gh release upload v1.22.0 wishwehad-browser-mac-arm64.dmg wishwehad-browser-win-x64.zip
+          for f in pieces/*; do gh release delete-asset v1.22.0 "$(basename "$f")" --yes; done
+          gh release edit v1.22.0 --draft=false --latest
